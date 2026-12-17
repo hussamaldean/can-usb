@@ -1,0 +1,38 @@
+# --- STM32CubeIDE build output ---
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# --- STM32CubeIDE / Eclipse per-user files ---
+*.launch
+.metadata/
+RemoteSystemsTempFiles/
+CAN-USB/.settings/language.settings.xml
+
+# --- KiCad per-user and backup files ---
+*-backups/
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache
+\#auto_saved_files#
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
